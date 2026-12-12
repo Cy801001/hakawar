@@ -93,7 +93,7 @@
       <a class="btn" href="http://hn.frp.one:31904/download">下载最新版</a>
       <a class="btn ghost" href="https://github.com/Cy801001/hakawar/releases">GitHub 备用下载</a>
     </p>
-    <div class="meta">当前版本 2.9.2 · versionCode 20902 · 需要 Android 7.0 以上</div>
+    <div class="meta">当前版本 2.9.3 · versionCode 20903 · 需要 Android 7.0 以上</div>
   </div>
 </header>
 
@@ -142,16 +142,12 @@
 
 <section>
   <div class="wrap">
-    <h2>2.9.2 更新</h2>
+    <h2>2.9.3 更新</h2>
     <ul class="log">
-      <li><b>核打击演出重做</b>：15 秒延长到 26 秒，机场滑跑、爬升各段都拉长了</li>
-      <li><b>跟弹镜头</b>：投弹后镜头跟着炸弹下坠 4.4 秒，不再是高空远景</li>
-      <li><b>爆炸抬升</b>：落地后 3 秒抬到全景，能看全蘑菇云</li>
-      <li><b>冲击波环</b>：落地后 3.5 秒从 30 米扩到 790 米</li>
-      <li><b>B-29 螺旋桨</b>：四台发动机的桨盘自转，离地后尾焰点亮</li>
-      <li><b>B-29 起落架</b>：轮组从模型里单独切出，离地后 1.8 秒收进机身</li>
-      <li><b>战场镜头</b>：压低看向地面，机身和下方战场同框</li>
-      <li><b>服务器</b>：新增 HTTP 分发（/download）、官网托管、控制台 list / rooms / kick</li>
+      <li><b>回滚 B-29 起落架</b>：上一版把模型切坏了，这一版恢复原模型，起落架不再改动</li>
+      <li><b>修复核爆卡死</b>：一次放 66 个特效让手机直接卡住，压到 14 个，靠冲击波环和蘑菇云撑画面</li>
+      <li><b>修复炮塔带动车体</b>：加载时把 Turret 网格里混进来的车体面剥离回 Hull，转动炮塔不再拖着车体</li>
+      <li>保留 2.9.2 的核打击演出：26 秒、跟弹下坠、爆炸抬升全景、螺旋桨自转</li>
     </ul>
   </div>
 </section>
