@@ -191,5 +191,19 @@
   <a href="https://github.com/Cy801001/hakawar">GitHub</a>
 </footer>
 
+<script>
+/* 同一个页面要在两个地方跑：
+   - 自家服务器（有 /download，国内快）
+   - GitHub Pages（没有 /download，用 Release 链接）
+   按域名自动选，避免其中一边出现死链。 */
+(function () {
+  var onPages = /github\.io$/i.test(location.hostname);
+  if (!onPages) return;
+  var a = document.querySelector('a[href="/download"]');
+  if (!a) return;
+  a.href = "https://github.com/Cy801001/hakawar/releases/latest";
+  a.textContent = "下载最新版（GitHub）";
+})();
+</script>
 </body>
 </html>
