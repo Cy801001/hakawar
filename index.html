@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哈克大战 · Hake War</title>
+<meta name="description" content="哈克大战（Hake War）：Android 坦克与步兵对战游戏，16 辆载具、步兵模式、联机 1v1、核打击演出。">
+<style>
+  :root {
+    --bg: #070a0f;
+    --panel: #101b24;
+    --line: #22384a;
+    --cyan: #3be0ff;
+    --text: #e2eff8;
+    --dim: #7e97a8;
+    --dimmer: #415665;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+
+  header {
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, #0c1620 0%, #070a0f 100%);
+    padding: 64px 0 48px;
+    text-align: center;
+  }
+  .kicker { color: var(--dimmer); font-size: 12px; letter-spacing: .34em; text-transform: uppercase; }
+  h1 { font-size: 46px; margin: 10px 0 4px; letter-spacing: .06em; }
+  h1 span { color: var(--cyan); }
+  .sub { color: var(--dim); font-size: 15px; }
+  .rule { width: 96px; height: 2px; background: var(--cyan); margin: 22px auto; opacity: .8; }
+
+  .btn {
+    display: inline-block; padding: 15px 42px; margin: 6px;
+    background: #1b4a5e; color: #b9f2ff; border: 1px solid var(--cyan);
+    border-radius: 5px; font-size: 17px; font-weight: 600;
+  }
+  .btn:hover { background: #245f78; }
+  .btn.ghost { background: transparent; color: var(--dim); border-color: var(--line); }
+  .btn.ghost:hover { color: var(--cyan); border-color: var(--cyan); }
+  .meta { color: var(--dimmer); font-size: 12px; margin-top: 14px; }
+
+  section { padding: 54px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 15px; letter-spacing: .22em; color: var(--dim); text-transform: uppercase;
+       margin: 0 0 22px; font-weight: 600; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 4px; padding: 18px 20px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 16px; color: #b9f2ff; }
+  .card p { margin: 0; color: var(--dim); font-size: 13.5px; }
+
+  ul.log { list-style: none; padding: 0; margin: 0; }
+  ul.log li {
+    padding: 10px 0 10px 20px; border-bottom: 1px dashed #16242f;
+    color: var(--dim); font-size: 14px; position: relative;
+  }
+  ul.log li::before {
+    content: ""; position: absolute; left: 2px; top: 19px;
+    width: 6px; height: 6px; background: var(--cyan); border-radius: 1px;
+  }
+  ul.log li b { color: var(--text); font-weight: 600; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #16242f; }
+  th { color: var(--dimmer); font-weight: 600; font-size: 12px; letter-spacing: .1em; }
+  td { color: var(--dim); }
+  code { background: #0d1720; border: 1px solid var(--line); border-radius: 3px;
+         padding: 1px 6px; color: #9fd8ea; font-size: 12.5px; }
+
+  footer { padding: 40px 0 60px; text-align: center; color: var(--dimmer); font-size: 12.5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Aether Engine 5.1</div>
+    <h1>哈克<span>大战</span></h1>
+    <div class="sub">Hake War · Android 坦克与步兵对战</div>
+    <div class="rule"></div>
+    <p>
+      <a class="btn" href="/download">下载最新版</a>
+      <a class="btn ghost" href="https://github.com/Cy801001/hakawar/releases">GitHub 备用下载</a>
+    </p>
+    <div class="meta">当前版本 2.9.1 · versionCode 20901 · 需要 Android 7.0 以上</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>关于</h2>
+    <p style="color:#b8cad8; font-size:15px">
+      自研引擎的坦克对战游戏。二战房与现代房分开，载具按模块与血条两种规则结算；
+      徒步模式可以扛着 AK-74M 和 RPG-7 打坦克，用 FPV 自杀无人机顶攻；
+      联机是 1v1 单挑，自己开服务器，进大厅点名字邀请，双方准备后开打。
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>内容</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>16 辆载具</h3>
+        <p>苏、美、德、日、中五个系，从 M4A1、T-34-85 到 M1A2、T-90M、ZTZ-99A。</p>
+      </div>
+      <div class="card">
+        <h3>两种伤害规则</h3>
+        <p>模块模式看成员、弹药架、传动；血条模式看整体血量与爆炸反应装甲。</p>
+      </div>
+      <div class="card">
+        <h3>步兵对抗</h3>
+        <p>24 v 24，AK 打头 100、上身 34，RPG 破甲 350 穿深，绷带回血，补给件 10 次。</p>
+      </div>
+      <div class="card">
+        <h3>联机 1v1</h3>
+        <p>大厅列在线玩家，点名字邀请；地图与载具自选，双方按准备开始。</p>
+      </div>
+      <div class="card">
+        <h3>核打击</h3>
+        <p>六杀之后 B-29 / 图-160 临空投弹，26 秒完整演出：机场滑跑、跟弹下坠、蘑菇云全景。</p>
+      </div>
+      <div class="card">
+        <h3>莱茵河畔</h3>
+        <p>1100 米巷战地图，楼群与 24 米宽街道，坦克能开进去。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>2.9.1 更新</h2>
+    <ul class="log">
+      <li><b>步兵补给</b>：按住 2 秒补满 AK、加 1 发 RPG、加 1 架 FPV，一共 10 次</li>
+      <li><b>FPV</b> 携带量从 2 提到 10</li>
+      <li><b>联机大厅</b>：地图 / 载具选择、在线人数、点人邀请、取消邀请、准备开局</li>
+      <li><b>联机小地图</b>：对手常显红色菱形，不用满地图找人</li>
+      <li><b>修复莱茵河畔渲染失败</b>：网格内存从约 348 MB 降到 17 MB</li>
+      <li><b>修复</b>步兵穿墙、子弹穿墙</li>
+      <li><b>更新推送</b>：进大厅即检测版本，旧版给下载链接</li>
+      <li><b>昵称系统</b>：首次进入必须取名，存本地，服务器按昵称认人</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>安装</h2>
+    <table>
+      <tr><th>系统</th><td>Android 7.0（API 24）及以上</td></tr>
+      <tr><th>架构</th><td>arm64-v8a</td></tr>
+      <tr><th>安装包</th><td>约 37.5 MB</td></tr>
+      <tr><th>权限</th><td>网络（联机）、存储（存档）</td></tr>
+    </table>
+    <p style="color:var(--dim); font-size:13.5px; margin-top:16px">
+      安装包使用自签名证书，与之前其它签名的版本不能直接覆盖，需要先卸载旧版。
+      卸载会清空存档，昵称和服务器地址需要重新填一次。
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>自己开服务器</h2>
+    <p style="color:#b8cad8; font-size:14.5px">
+      联机不由官方托管：自己电脑上开一个大厅进程，玩家连过来即可。
+      服务器同时提供 HTTP 下载，玩家可以直接从你的节点拿安装包。
+    </p>
+    <p style="color:var(--dim); font-size:13.5px">
+      <code>java -jar SteelTideServer.jar 7777 7778</code><br>
+      7777 是大厅端口，7778 是 HTTP 下载端口；两条都要在 FRP 上各映射一条 TCP 隧道。
+    </p>
+  </div>
+</section>
+
+<footer>
+  哈克大战 · Hake War · Aether Engine 5.1 ·
+  <a href="https://github.com/Cy801001/hakawar">GitHub</a>
+</footer>
+
+</body>
+</html>
