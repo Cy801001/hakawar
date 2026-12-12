@@ -90,10 +90,10 @@
     <div class="sub">Hake War · Android 坦克与步兵对战</div>
     <div class="rule"></div>
     <p>
-      <a class="btn" href="/download">下载最新版</a>
+      <a class="btn" href="http://hn.frp.one:31904/download">下载最新版</a>
       <a class="btn ghost" href="https://github.com/Cy801001/hakawar/releases">GitHub 备用下载</a>
     </p>
-    <div class="meta">当前版本 2.9.1 · versionCode 20901 · 需要 Android 7.0 以上</div>
+    <div class="meta">当前版本 2.9.2 · versionCode 20902 · 需要 Android 7.0 以上</div>
   </div>
 </header>
 
@@ -142,16 +142,16 @@
 
 <section>
   <div class="wrap">
-    <h2>2.9.1 更新</h2>
+    <h2>2.9.2 更新</h2>
     <ul class="log">
-      <li><b>步兵补给</b>：按住 2 秒补满 AK、加 1 发 RPG、加 1 架 FPV，一共 10 次</li>
-      <li><b>FPV</b> 携带量从 2 提到 10</li>
-      <li><b>联机大厅</b>：地图 / 载具选择、在线人数、点人邀请、取消邀请、准备开局</li>
-      <li><b>联机小地图</b>：对手常显红色菱形，不用满地图找人</li>
-      <li><b>修复莱茵河畔渲染失败</b>：网格内存从约 348 MB 降到 17 MB</li>
-      <li><b>修复</b>步兵穿墙、子弹穿墙</li>
-      <li><b>更新推送</b>：进大厅即检测版本，旧版给下载链接</li>
-      <li><b>昵称系统</b>：首次进入必须取名，存本地，服务器按昵称认人</li>
+      <li><b>核打击演出重做</b>：15 秒延长到 26 秒，机场滑跑、爬升各段都拉长了</li>
+      <li><b>跟弹镜头</b>：投弹后镜头跟着炸弹下坠 4.4 秒，不再是高空远景</li>
+      <li><b>爆炸抬升</b>：落地后 3 秒抬到全景，能看全蘑菇云</li>
+      <li><b>冲击波环</b>：落地后 3.5 秒从 30 米扩到 790 米</li>
+      <li><b>B-29 螺旋桨</b>：四台发动机的桨盘自转，离地后尾焰点亮</li>
+      <li><b>B-29 起落架</b>：轮组从模型里单独切出，离地后 1.8 秒收进机身</li>
+      <li><b>战场镜头</b>：压低看向地面，机身和下方战场同框</li>
+      <li><b>服务器</b>：新增 HTTP 分发（/download）、官网托管、控制台 list / rooms / kick</li>
     </ul>
   </div>
 </section>
@@ -190,20 +190,5 @@
   哈克大战 · Hake War · Aether Engine 5.1 ·
   <a href="https://github.com/Cy801001/hakawar">GitHub</a>
 </footer>
-
-<script>
-/* 同一个页面要在两个地方跑：
-   - 自家服务器（有 /download，国内快）
-   - GitHub Pages（没有 /download，用 Release 链接）
-   按域名自动选，避免其中一边出现死链。 */
-(function () {
-  var onPages = /github\.io$/i.test(location.hostname);
-  if (!onPages) return;
-  var a = document.querySelector('a[href="/download"]');
-  if (!a) return;
-  a.href = "https://github.com/Cy801001/hakawar/releases/latest";
-  a.textContent = "下载最新版（GitHub）";
-})();
-</script>
 </body>
 </html>
